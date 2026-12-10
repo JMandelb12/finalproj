@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item android:id="@+id/action_add_ingredient"
+        android:title="Add Ingredient"
+        app:showAsAction="never" />
+
+    <item android:id="@+id/action_delete_ingredient"
+        android:title="Delete Ingredient"
+        app:showAsAction="never" />
+
+    <item android:id="@+id/action_make_recipe"
+        android:title="Make Recipe"
+        app:showAsAction="never" />
+
+    <item android:id="@+id/action_all_recipes"
+        android:title="All Recipes"
+        app:showAsAction="never" />
+
+    <item android:id="@+id/action_saved_recipes"
+        android:title="Saved Recipes"
+        app:showAsAction="never" />
+</menu>
